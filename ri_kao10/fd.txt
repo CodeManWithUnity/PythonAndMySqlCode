@@ -1,0 +1,3 @@
+fd.txt
+info.txt
+ri_kao10.py
